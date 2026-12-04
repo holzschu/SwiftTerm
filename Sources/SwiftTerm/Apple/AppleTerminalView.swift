@@ -2581,8 +2581,9 @@ extension TerminalView {
                 value = 0x1b
             case "^", "6":
                 value = 0x1e
-            case " ":
-                value = 0
+            // a-Shell/iOS: we need control-space to switch language.
+            // case " ":
+            //    value = 0
             default:
                 return []
             }
